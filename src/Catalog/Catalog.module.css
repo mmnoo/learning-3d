@@ -1,0 +1,36 @@
+.title {
+  margin: 0 0 12px;
+}
+
+.list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 8px;
+  border: 1px solid #eee;
+  border-radius: 8px;
+}
+
+.thumbnail {
+  width: 100%;
+  height: 100px;
+  /* Shrinks large images to fit but never enlarges small ones, which
+     would blur them and distort their size relative to other items */
+  object-fit: scale-down;
+}
+
+.name {
+  font-weight: bold;
+  text-align: center;
+  text-transform: capitalize;
+}
