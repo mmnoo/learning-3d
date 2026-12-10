@@ -1,4 +1,5 @@
 import { Canvas, useThree } from "@react-three/fiber";
+import { OrbitControls } from "@react-three/drei";
 import { Room } from "./Room";
 
 const CAMERA_Z = 4;
@@ -55,6 +56,7 @@ export const App = () => {
   return (
     <div id="canvas-container">
       <Canvas camera={{ position: [0, 0, CAMERA_Z], fov: 70 }}>
+        <OrbitControls />
         <Scene />
       </Canvas>
     </div>
